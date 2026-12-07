@@ -42,7 +42,7 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/redcenterstudio/bubble-schema-stats.git"
+    "url": "https://github.com/housesharingappjerome-wq/bubble-schema-stats.git"
   },
   "engines": {
     "node": ">=18"
