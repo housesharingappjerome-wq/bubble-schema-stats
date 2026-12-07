@@ -1,0 +1,54 @@
+{
+  "name": "bubble-schema-stats",
+  "version": "0.1.0",
+  "description": "Fast, local-only CLI to inspect exported .bubble JSON schemas, count tables and workflows, and estimate Cloudflare D1 migration complexity.",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "bin": {
+    "bubble-schema-stats": "./dist/cli.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "build:test": "tsc -p tsconfig.test.json",
+    "test": "npm run build && npm run build:test && node --test dist-test/test",
+    "prepublishOnly": "npm test"
+  },
+  "keywords": [
+    "bubble",
+    "bubble-io",
+    "bubble.io",
+    "bubble-app",
+    "bubble-export",
+    "bubble-schema",
+    "schema-analyzer",
+    "schema-stats",
+    "cloudflare",
+    "cloudflare-d1",
+    "d1",
+    "d1-migration",
+    "no-code",
+    "nocode",
+    "cli",
+    "migration",
+    "static-analysis"
+  ],
+  "author": "Red Center Studio",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/redcenterstudio/bubble-schema-stats.git"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "typescript": "^5.7.2"
+  }
+}

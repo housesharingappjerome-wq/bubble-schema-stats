@@ -1,0 +1,71 @@
+{
+  "user_types": {
+    "user": {
+      "display": "User",
+      "fields": {
+        "email": { "display": "email", "value": "text" },
+        "role": { "display": "role", "value": "option.user_role" },
+        "old_field": { "display": "old_field", "value": "text", "deleted": true }
+      }
+    },
+    "project": {
+      "display": "Project",
+      "fields": {
+        "title": { "display": "title", "value": "text" },
+        "owner": { "display": "owner", "value": "user" },
+        "status": { "display": "status", "value": "option.project_status" }
+      }
+    },
+    "legacy_table": {
+      "display": "Legacy",
+      "deleted": true,
+      "fields": {
+        "unused": { "display": "unused", "value": "text" }
+      }
+    }
+  },
+  "option_sets": {
+    "user_role": {
+      "display": "User Role",
+      "options": {
+        "admin": { "display": "Admin" },
+        "member": { "display": "Member" }
+      }
+    },
+    "project_status": {
+      "display": "Project Status",
+      "options": {
+        "draft": { "display": "Draft" },
+        "active": { "display": "Active" }
+      }
+    }
+  },
+  "pages": {
+    "index": {
+      "name": "index",
+      "workflows": {
+        "wf_login": { "type": "ButtonClick" },
+        "wf_signup": { "type": "ButtonClick" }
+      }
+    },
+    "dashboard": {
+      "name": "dashboard",
+      "workflows": {
+        "wf_create_project": { "type": "ButtonClick" },
+        "wf_deleted": { "type": "ButtonClick", "deleted": true }
+      }
+    }
+  },
+  "element_definitions": {
+    "navbar": {
+      "name": "Header Navbar",
+      "workflows": {
+        "wf_logout": { "type": "ButtonClick" }
+      }
+    }
+  },
+  "api": {
+    "sync_stripe": { "properties": { "wf_name": "sync_stripe" } },
+    "daily_digest": { "properties": { "wf_name": "daily_digest" } }
+  }
+}
